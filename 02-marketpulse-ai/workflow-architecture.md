@@ -165,7 +165,11 @@ The AI generates a structured JSON response containing
 classifications, summary, insights, recommendations
 and a marketing calendar.
 
-The default configured model is gemini-2.5-flash.
+The default configured model is gemini-3.5-flash-lite.
+
+This model was successfully used during live application
+testing on December 14, 2026, after the previous Gemini
+2.5 Flash configuration no longer worked in the test environment.
 
 ### 5.6 Output Validation Layer
 
