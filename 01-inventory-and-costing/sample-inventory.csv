@@ -1,0 +1,5 @@
+Ingredient,Unit,Opening stock,Opening unit cost,Reorder level
+Rice,kg,50,1800,10
+Tomatoes,kg,20,1200,5
+Oil,litre,15,2200,4
+Chicken,kg,25,3500,5
