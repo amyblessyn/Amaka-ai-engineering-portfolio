@@ -25,9 +25,16 @@ An intelligent workflow that combines Google Forms, Google Sheets, Google Apps S
 - Automated email reporting
 - Structured prompt engineering
 
-## Workflow
+## System Architecture
 
-Google Forms → Google Sheets → Automated Processing → AI Analysis → Management Report → Human Review
+![SMART AI KITCHEN System Architecture](screenshots/08-system-architecture.png)
+
+The workflow integrates operational data collection,
+automated processing, inventory management, food
+costing, AI-powered business analysis and management
+email reporting.
+
+[View detailed workflow architecture](workflow-architecture.md)
 
 ## Key Features
 
