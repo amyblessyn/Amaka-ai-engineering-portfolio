@@ -1,0 +1,13 @@
+Business date,Transaction,Item,Quantity,Unit price NGN,Notes
+2026-12-01,Purchase,Rice,25,1900,Additional stock
+2026-12-01,Purchase,Tomatoes,10,1300,Fresh supplies
+2026-12-01,Sale,Jollof rice,40,1600,Lunch orders
+2026-12-01,Sale,Chicken rice,25,2500,Customer orders
+2026-12-01,Waste,Tomatoes,2,,Spoilage
+2026-12-02,Purchase,Chicken,15,3600,Stock replenishment
+2026-12-02,Usage,Oil,1,,Separate kitchen usage
+2026-12-02,Sale,Jollof rice,60,1600,Lunch service
+2026-12-02,Sale,Chicken rice,35,2500,Evening orders
+2026-12-02,Waste,Rice,1,,Kitchen spillage
+2026-12-03,Sale,Jollof rice,50,1600,Customer orders
+2026-12-03,Sale,Chicken rice,40,2500,Customer orders
