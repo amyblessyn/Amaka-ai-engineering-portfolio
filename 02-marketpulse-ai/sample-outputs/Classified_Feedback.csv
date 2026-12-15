@@ -1,0 +1,31 @@
+﻿id,sentiment,theme
+1,Positive,Food Quality
+2,Negative,Delivery
+3,Positive,Food Quality
+4,Negative,Portion Size
+5,Positive,Customer Service
+6,Positive,Menu Preference
+7,Negative,Packaging
+8,Positive,Pricing
+9,Negative,Food Temperature
+10,Positive,Customer Loyalty
+11,Positive,Food Quality
+12,Neutral,Food Quality
+13,Positive,Customer Service
+14,Negative,Order Accuracy
+15,Positive,Menu Preference
+16,Positive,Customer Service
+17,Negative,Food Quality
+18,Positive,Order Accuracy
+19,Neutral,Menu Variety
+20,Negative,Delivery
+21,Positive,Food Quality
+22,Positive,Packaging
+23,Neutral,Overall Experience
+24,Negative,Food Quality
+25,Positive,Food Quality
+26,Positive,Delivery
+27,Neutral,Menu Variety
+28,Neutral,Customer Service
+29,Positive,Food Quality
+30,Negative,Packaging
