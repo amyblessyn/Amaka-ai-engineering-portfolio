@@ -11,13 +11,16 @@
 > intelligence and AI-powered marketing strategies for
 > Nigerian food, restaurant and catering businesses.
 
+**Lead Developer and Technical Implementer:** Amaka Blessing Ejibendu  
+**Professional Focus:** Prompt Engineering, Generative AI and AI Automation  
+**Project Role:** Team Lead and Primary Technical Contributor  
 **Parent Project:** SMART AI KITCHEN  
 **Application:** MarketPulse AI  
-**Developed by:** Group 12  
+**Original Capstone Team:** Group 12  
 **Programme:** TechCrush Prompt Engineering Capstone  
 **Sector:** Food, Restaurant and Catering  
 **Country:** Nigeria  
-**Year:** 2026  
+**Year:** 2026
 
 ---
 
@@ -550,20 +553,59 @@ production deployment.
 - [Mermaid Documentation](https://mermaid.js.org/)
 - [GitHub Documentation](https://docs.github.com/)
 
-## 22. Acknowledgements
+## 22. Project Attribution and Individual Technical Ownership
 
-Developed by Group 12 as part of the TechCrush
+### Lead Developer and Technical Implementer
+
+**Amaka Blessing Ejibendu**
+
+Prompt Engineer | Generative AI Developer |
+AI Automation Specialist
+
+I served as the team lead and primary technical
+contributor for the SMART AI KITCHEN capstone project.
+
+### My Individual Technical Contributions
+
+- AI solution design and workflow development.
+- Python and Streamlit application implementation.
+- Google Gemini API integration.
+- Master system prompt design and optimization.
+- Customer feedback processing and sentiment analysis.
+- Structured JSON input and output implementation.
+- Business intelligence dashboard development.
+- AI-powered marketing calendar generation.
+- Automated report generation and download functionality.
+- API integration troubleshooting and model configuration.
+- Functional testing and AI output evaluation.
+- Responsible AI assessment and limitation identification.
+- Technical documentation and GitHub portfolio development.
+
+### Technical Ownership
+
+The primary technical design, development, implementation,
+prompt engineering, troubleshooting, testing and technical
+documentation of MarketPulse AI were carried out by me,
+Amaka Blessing Ejibendu.
+
+This project originated within Group 12 of the TechCrush
 Prompt Engineering Capstone Programme, 2026.
 
-The project explores practical applications of
-artificial intelligence within Nigeria's food,
-restaurant and catering sector.
+It is presented in my personal professional portfolio to
+demonstrate my individual technical contributions,
+practical AI implementation skills and ability to develop
+solutions for real-world business challenges.
+
+The original capstone team is acknowledged as part of
+the project's collaborative academic framework.
 
 ---
 
-**SMART AI KITCHEN | MarketPulse AI | Group 12**
+**Designed, Implemented and Documented by Amaka Blessing Ejibendu**
+
+SMART AI KITCHEN | MarketPulse AI
 
 *Transforming customer feedback into actionable
 business intelligence.*
 
-[Return to SMART AI KITCHEN Main Portfolio](../README.md)
+[Return to Main Portfolio](../README.md)
