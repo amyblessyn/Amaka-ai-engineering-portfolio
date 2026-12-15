@@ -9,6 +9,10 @@
 ![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-blue)
 ![Industry](https://img.shields.io/badge/Industry-Food_and_Catering-orange)
 
+**Lead Developer:** Amaka Blessing Ejibendu  
+**Professional Focus:** Prompt Engineering, Generative AI and AI Automation  
+**Project Role:** Team Lead and Primary Technical Contributor
+
 ---
 
 ## Project Overview
@@ -380,19 +384,34 @@ Additional controlled testing and production hardening are recommended before de
 
 ## Project Attribution
 
-**Programme:** TechCrush Prompt Engineering
+**Lead Developer and Technical Implementer:** Amaka Blessing Ejibendu  
+**Professional Focus:** Prompt Engineering, Generative AI and AI Automation  
+**Project Role:** Team Lead and Primary Technical Contributor  
+**Parent Project:** SMART AI KITCHEN — Mama's Kitchen  
+**Original Capstone Team:** Group 12  
+**Programme:** TechCrush Prompt Engineering Capstone  
+**Sector:** Food, Restaurant and Catering  
+**Country:** Nigeria  
+**Year:** 2026  
 
-**Project:** Capstone — Group 12
+### Individual Technical Ownership
 
-**Sector:** Food, Restaurants and Catering
+The primary technical design, development, implementation,
+prompt engineering, automation configuration, troubleshooting,
+testing and technical documentation of this solution were
+carried out by Amaka Blessing Ejibendu.
 
-**Business:** SMART AI KITCHEN (Mama's Kitchen)
-
-**Country:** Nigeria
-
-**Year:** 2026
+This project originated within the Group 12 capstone framework
+and is presented in my personal professional portfolio to
+demonstrate my individual technical contributions and
+practical AI implementation skills.
 
 ---
+
+**Designed, Implemented and Documented by Amaka Blessing Ejibendu**
+
+*Building practical AI solutions for real-world business challenges.*
+
 
 ### SMART AI KITCHEN
 
