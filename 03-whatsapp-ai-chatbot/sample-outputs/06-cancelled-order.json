@@ -1,0 +1,27 @@
+{
+  "customer_name": "Amaka Blessing Ejibendu",
+  "phone_number": "whatsapp:+234XXXXXXXXXX",
+  "items": [
+    {
+      "meal": "Egusi soup and swallow",
+      "quantity": 2,
+      "unit_price": 3000,
+      "subtotal": 6000
+    }
+  ],
+  "food_subtotal": 6000,
+  "order_method": "Pickup",
+  "delivery_address": "",
+  "requested_date": "2026-12-24",
+  "requested_time": "12:00",
+  "special_instructions": "",
+  "customer_confirmation": false,
+  "order_complete": false,
+  "new_confirmation_event": false,
+  "ready_to_record": false,
+  "order_status": "Cancelled",
+  "payment_status": "Unpaid",
+  "missing_fields": [
+    "special_instructions"
+  ]
+}
