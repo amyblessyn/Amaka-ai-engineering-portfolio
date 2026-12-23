@@ -1,0 +1,31 @@
+{
+  "customer_name": "Amaka Blessing Ejibendu",
+  "phone_number": "whatsapp:+234XXXXXXXXXX",
+  "items": [
+    {
+      "meal": "Jollof rice",
+      "quantity": 2,
+      "unit_price": 1650,
+      "subtotal": 3300
+    },
+    {
+      "meal": "Grilled chicken",
+      "quantity": 1,
+      "unit_price": 3000,
+      "subtotal": 3000
+    }
+  ],
+  "food_subtotal": 6300,
+  "order_method": "Delivery",
+  "delivery_address": "15 Demo Crescent, GRA Phase 2, Port Harcourt",
+  "requested_date": "2026-12-24",
+  "requested_time": "13:00",
+  "special_instructions": "None",
+  "customer_confirmation": true,
+  "order_complete": true,
+  "new_confirmation_event": true,
+  "ready_to_record": true,
+  "order_status": "Confirmed",
+  "payment_status": "Unpaid",
+  "missing_fields": []
+}
