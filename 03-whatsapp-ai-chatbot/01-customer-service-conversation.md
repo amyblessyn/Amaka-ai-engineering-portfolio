@@ -49,7 +49,7 @@ The following conversations are reconstructed summaries of the practical tests. 
 
 ### Implementation Evidence
 
-![Customer Greeting](../screenshots/03-whatsapp-customer-greeting.png)
+![Customer Greeting](https://raw.githubusercontent.com/amyblessyn/Amaka-ai-engineering-portfolio/main/03-whatsapp-ai-chatbot/screenshots/03-whatsapp-customer-greeting.png)
 
 ---
 
@@ -83,7 +83,7 @@ The chatbot presented the following approved menu:
 
 ### Implementation Evidence
 
-![Menu and Pricing](../screenshots/04-whatsapp-menu-and-pricing.png)
+![Menu and Pricing](https://raw.githubusercontent.com/amyblessyn/Amaka-ai-engineering-portfolio/main/03-whatsapp-ai-chatbot/screenshots/04-whatsapp-menu-and-pricing.png)
 
 ---
 
@@ -152,7 +152,7 @@ The chatbot continued requesting the missing fulfilment information rather than 
 
 ### Implementation Evidence
 
-![Conversation Memory](../screenshots/05-whatsapp-conversation-memory.png)
+![Conversation Memory](https://raw.githubusercontent.com/amyblessyn/Amaka-ai-engineering-portfolio/main/03-whatsapp-ai-chatbot/screenshots/05-whatsapp-conversation-memory.png)
 
 ---
 
