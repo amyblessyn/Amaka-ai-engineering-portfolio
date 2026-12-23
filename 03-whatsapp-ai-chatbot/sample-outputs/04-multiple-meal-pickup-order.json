@@ -1,0 +1,31 @@
+{
+  "customer_name": "Amaka Blessing Ejibendu",
+  "phone_number": "whatsapp:+234XXXXXXXXXX",
+  "items": [
+    {
+      "meal": "Fried rice",
+      "quantity": 3,
+      "unit_price": 2000,
+      "subtotal": 6000
+    },
+    {
+      "meal": "Grilled chicken",
+      "quantity": 2,
+      "unit_price": 3000,
+      "subtotal": 6000
+    }
+  ],
+  "food_subtotal": 12000,
+  "order_method": "Pickup",
+  "delivery_address": "",
+  "requested_date": "2026-12-24",
+  "requested_time": "14:00",
+  "special_instructions": "None",
+  "customer_confirmation": true,
+  "order_complete": true,
+  "new_confirmation_event": true,
+  "ready_to_record": true,
+  "order_status": "Confirmed",
+  "payment_status": "Unpaid",
+  "missing_fields": []
+}
