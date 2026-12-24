@@ -24,6 +24,20 @@ The CRM connects to the existing SMART AI KITCHEN
 operational spreadsheet, alongside the inventory,
 food costing and WhatsApp order management systems.
 
+## My Role and Technical Contributions
+
+- AI prompt engineering and structured output design.
+- CRM workflow design and implementation.
+- Gemini API integration and configuration.
+- Google Sheets database integration.
+- Google Apps Script backend automation.
+- Web application deployment and functional testing.
+- Rule-based urgent complaint detection.
+- Management email notification workflow.
+- Responsible AI and human oversight implementation.
+- Prompt injection resistance testing.
+- Technical documentation and implementation verification.
+
 ## Implementation Status
 
 Functional private web application successfully deployed
@@ -33,6 +47,10 @@ The demonstration includes live Gemini AI analysis,
 persistent database records, management email
 notifications, complaint resolution tracking and
 responsible AI safeguards.
+
+Complaints are currently registered manually through
+the CRM dashboard. Direct WhatsApp complaint ingestion
+is a potential future enhancement.
 
 ## Project Attribution
 
